@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1424">
+  <meta name="description" content="Discover businesses, unlock opportunities and connect with people building what comes next.">
+  <title>OIKORA | Buy. Sell. Grow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="status-dot"></span><span>OIKORA IS TAKING SHAPE</span><i></i><span>Starting in Hyderabad, India</span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="OIKORA home">
+      <span class="brand-symbol" aria-hidden="true"><i></i><b></b></span><span>OIKORA</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#opportunities">Opportunities</a><a href="#categories">Explore</a><a href="#franchise">Franchises</a><a href="#corporate">Corporate</a>
+    </nav>
+    <div class="header-actions"><a class="header-sell" href="#sell">For business owners</a><a class="button button-nav" href="#sell">List your business <span>↗</span></a></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div><div class="hero-halo" aria-hidden="true"></div>
+      <div class="hero-layout">
+        <div class="hero-copy reveal">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-dash"></span> WHERE BUSINESSES FIND THEIR NEXT CHAPTER</div>
+          <h1>Every great<br>business move<br><span>starts somewhere.</span></h1>
+          <p>Discover businesses, unlock opportunities and connect with people building what comes next.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#opportunities">Explore opportunities <span>↗</span></a><a class="button button-outline" href="#sell">List your business <span>↗</span></a></div>
+          <div class="hero-search-wrap">
+            <form class="search-box" id="search-form" role="search">
+              <span class="search-glyph" aria-hidden="true">⌕</span>
+              <label class="search-field"><span class="sr-only">Search business opportunities</span><input id="search-input" type="search" placeholder="Try “cafe in Hyderabad”"></label>
+              <span class="search-divider"></span>
+              <label class="location-field"><span aria-hidden="true">⌖</span><select aria-label="Choose a location"><option>Hyderabad</option><option>Bengaluru</option><option>Mumbai</option><option>All India</option></select></label>
+              <button class="search-submit" type="submit" aria-label="Search opportunities">→</button>
+            </form>
+            <div class="search-hint"><span>Explore</span><button type="button" data-search="cafe">Cafes</button><button type="button" data-search="restaurant">Restaurants</button><button type="button" data-search="salon">Wellness</button><button type="button" data-search="retail">Retail</button></div>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Illustration of connected business opportunities">
+          <div class="orbit orbit-outer"></div><div class="orbit orbit-middle"></div><div class="orbit orbit-inner"></div>
+          <div class="connection connection-one"></div><div class="connection connection-two"></div><div class="connection connection-three"></div>
+          <div class="core-emblem"><span class="core-ring"><i></i></span><span>O</span></div>
+          <span class="orbit-node node-one"><i>✳</i></span><span class="orbit-node node-two"><i>↗</i></span><span class="orbit-node node-three"><i>⌂</i></span><span class="orbit-node node-four"><i>◈</i></span>
+          <article class="float-card float-card-one"><span class="float-icon float-icon-cafe">C</span><div><small>FOOD & BEVERAGE</small><strong>Neighbourhood cafe</strong><span>Hyderabad · Demo listing</span></div><b class="float-arrow">↗</b></article>
+          <article class="float-card float-card-two"><span class="float-icon float-icon-growth">↗</span><div><small>FRANCHISE</small><strong>A new way to grow</strong><span>Explore opportunities</span></div></article>
+          <div class="stage-label stage-label-a"><span></span> LOCAL BUSINESSES</div><div class="stage-label stage-label-b">CONNECTED BY POSSIBILITY <span></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>01 <i></i> A MARKETPLACE FOR WHAT’S NEXT</span><a href="#opportunities">Scroll to explore <b>↓</b></a></div>
+    </section>
+
+    <section class="intro-strip" aria-label="OIKORA marketplace focus"><div class="intro-inner"><span class="intro-mark">O.</span><p>One place to discover what’s next<br><strong>for the business you’re building.</strong></p><span class="intro-rule"></span><span class="intro-note">SMALL BUSINESS MARKETPLACE<br><b>HYDERABAD, INDIA</b></span><a href="#how-it-works" class="round-link" aria-label="How OIKORA works">↘</a></div></section>
+
+    <section class="section opportunities-section" id="opportunities">
+      <div class="section-head reveal"><div><div class="eyebrow eyebrow-blue">A FIRST LOOK <span class="demo-chip">ILLUSTRATIVE DEMO DATA</span></div><h2>Potential looks<br>good on you.</h2></div><p>Explore a few example opportunities. Each listing below is fictional and included to show how businesses could appear on OIKORA.</p></div>
+      <div class="opportunity-grid" id="listing-grid">
+        <article class="opportunity-card reveal" data-category="cafe restaurant food beverage" data-location="hyderabad banjara hills">
+          <div class="opportunity-photo photo-cafe"><span class="photo-label"><i></i> DEMO OPPORTUNITY</span><button class="save-button" type="button" aria-label="Save Artisan neighbourhood cafe" aria-pressed="false">♡</button><span class="photo-location">⌖ Banjara Hills, Hyderabad</span></div>
+          <div class="opportunity-content"><div class="opportunity-meta"><span>CAFE & BAKERY</span><span>DEMO 01</span></div><h3>Artisan neighbourhood cafe</h3><p class="card-summary">An all-day cafe concept with a considered, community-first feel.</p><div class="asking-row"><span>Asking price</span><strong>₹48 lakh</strong></div><div class="financials"><div><span>Monthly revenue</span><strong>₹8.4 lakh</strong></div><div><span>Operating profit</span><strong>₹1.6 lakh</strong></div></div><a class="card-action" href="#sell">View opportunity <span>↗</span></a></div>
+        </article>
+        <article class="opportunity-card reveal" data-category="restaurant dining food beverage" data-location="hyderabad jubilee hills">
+          <div class="opportunity-photo photo-dining"><span class="photo-label"><i></i> DEMO OPPORTUNITY</span><button class="save-button" type="button" aria-label="Save Contemporary dining destination" aria-pressed="false">♡</button><span class="photo-location">⌖ Jubilee Hills, Hyderabad</span></div>
+          <div class="opportunity-content"><div class="opportunity-meta"><span>RESTAURANT</span><span>DEMO 02</span></div><h3>Contemporary dining destination</h3><p class="card-summary">A polished dining space with room for a new point of view.</p><div class="asking-row"><span>Asking price</span><strong>₹1.2 crore</strong></div><div class="financials"><div><span>Monthly revenue</span><strong>₹18.2 lakh</strong></div><div><span>Operating profit</span><strong>₹3.1 lakh</strong></div></div><a class="card-action" href="#sell">View opportunity <span>↗</span></a></div>
+        </article>
+        <article class="opportunity-card reveal" data-category="salon wellness beauty service" data-location="hyderabad madhapur">
+          <div class="opportunity-photo photo-wellness"><span class="photo-label"><i></i> DEMO OPPORTUNITY</span><button class="save-button" type="button" aria-label="Save Modern boutique beauty studio" aria-pressed="false">♡</button><span class="photo-location">⌖ Madhapur, Hyderabad</span></div>
+          <div class="opportunity-content"><div class="opportunity-meta"><span>WELLNESS & BEAUTY</span><span>DEMO 03</span></div><h3>Modern boutique beauty studio</h3><p class="card-summary">A bright, thoughtfully designed studio with a boutique sensibility.</p><div class="asking-row"><span>Asking price</span><strong>₹32 lakh</strong></div><div class="financials"><div><span>Monthly revenue</span><strong>₹5.6 lakh</strong></div><div><span>Operating profit</span><strong>₹92,000</strong></div></div><a class="card-action" href="#sell">View opportunity <span>↗</span></a></div>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No demo opportunities match that search. Try another category or location.</p>
+      <div class="data-note"><span>i</span> All listings and financial figures on this page are illustrative demo content, not verified offers.</div>
+      <div class="section-tail"><span>FIND THE RIGHT STARTING POINT</span><a href="#categories">Browse business categories <b>↗</b></a></div>
+    </section>
+
+    <section class="categories-section" id="categories"><div class="section category-layout"><div class="category-intro reveal"><div class="eyebrow eyebrow-blue">ROOM FOR EVERY KIND OF AMBITION</div><h2>What are you<br>looking to build?</h2><p>Browse business types and find a direction that feels like yours.</p><a href="#opportunities" class="inline-link">Explore opportunities <span>↗</span></a><span class="category-index">01—04 / DISCOVER</span></div><div class="category-grid">
+      <a class="category-tile tile-food reveal" href="#opportunities" data-search="restaurant"><span class="tile-number">01</span><span class="tile-art art-food">◒</span><span class="tile-bottom"><strong>Food & beverage</strong><small>Cafes, restaurants, bakeries</small><b>↗</b></span></a>
+      <a class="category-tile tile-retail reveal" href="#opportunities" data-search="retail"><span class="tile-number">02</span><span class="tile-art art-retail">▱</span><span class="tile-bottom"><strong>Retail</strong><small>Shops, stores, showrooms</small><b>↗</b></span></a>
+      <a class="category-tile tile-wellness reveal" href="#opportunities" data-search="salon"><span class="tile-number">03</span><span class="tile-art art-wellness">✳</span><span class="tile-bottom"><strong>Wellness & beauty</strong><small>Salons, spas, studios</small><b>↗</b></span></a>
+      <a class="category-tile tile-services reveal" href="#opportunities" data-search="service"><span class="tile-number">04</span><span class="tile-art art-services">⌘</span><span class="tile-bottom"><strong>Services & more</strong><small>Explore beyond the expected</small><b>↗</b></span></a>
+    </div></div></section>
+
+    <section class="franchise-section" id="franchise"><div class="franchise-inner"><div class="franchise-visual reveal"><div class="franchise-sun"></div><div class="franchise-orbit"></div><div class="franchise-monogram">F<span>+</span></div><div class="franchise-art-caption">A MODEL TO MAKE YOUR OWN<br><b>FRANCHISE OPPORTUNITIES</b></div><div class="franchise-card"><span>THE NEXT CHAPTER</span><strong>Build on<br>what works.</strong><b>↗</b></div></div><div class="franchise-copy reveal"><div class="eyebrow eyebrow-blue">FRANCHISE OPPORTUNITIES <span class="demo-chip">DEMO</span></div><h2>A head start<br>for your big idea.</h2><p>Explore example franchise concepts and imagine what established models could make possible in your market.</p><a class="button button-dark" href="#opportunities">Explore franchises <span>↗</span></a><span class="franchise-footnote">Illustrative franchise section · No live offers yet</span></div></div></section>
+
+    <section class="corporate-section" id="corporate"><div class="corporate-inner"><div class="corporate-copy reveal"><div class="eyebrow eyebrow-light">A BIGGER PICTURE <span class="coming-chip">ON THE ROADMAP</span></div><h2>For the moves<br>that move markets.</h2><p>OIKORA’s future corporate marketplace is intended for company acquisitions, regional operations and strategic partnerships.</p><a class="corporate-link" href="mailto:hello@oikora.in?subject=OIKORA%20corporate%20marketplace">Get in touch about corporate opportunities <span>↗</span></a></div><div class="corporate-visual reveal"><div class="corp-grid"></div><div class="corp-network"><i class="corp-line line-a"></i><i class="corp-line line-b"></i><i class="corp-line line-c"></i><span class="corp-node corp-node-a">01</span><span class="corp-node corp-node-b">02</span><span class="corp-node corp-node-c">03</span><span class="corp-node corp-node-core"><b>O</b></span></div><div class="corp-visual-note">STRATEGY<br><b>IN MOTION</b></div><span class="roadmap-label">CORPORATE MARKETPLACE · COMING SOON</span></div></div></section>
+
+    <section class="how-section" id="how-it-works"><div class="section"><div class="section-head how-head reveal"><div><div class="eyebrow eyebrow-blue">A CLEARER WAY FORWARD</div><h2>Good moves start<br>with a first step.</h2></div><p>Whether you’re exploring or ready to make a move, OIKORA gives the process a place to begin.</p></div><div class="steps-grid"><article class="step-card reveal"><span class="step-count">01</span><span class="step-icon">⌕</span><h3>Explore</h3><p>Browse opportunities by business type and location.</p><span class="step-line"></span></article><article class="step-card reveal"><span class="step-count">02</span><span class="step-icon">◎</span><h3>Find your fit</h3><p>Compare the details that matter to your next move.</p><span class="step-line"></span></article><article class="step-card reveal"><span class="step-count">03</span><span class="step-icon">↗</span><h3>Start a conversation</h3><p>Connect with a seller and take the next step at your pace.</p><span class="step-line"></span></article></div></div></section>
+
+    <section class="seller-section" id="sell"><div class="seller-inner"><div class="seller-copy reveal"><div class="eyebrow eyebrow-light">FOR BUSINESS OWNERS</div><h2>Your next chapter<br>deserves a good start.</h2><p>Put your business in front of people looking for their next opportunity. Start a conversation with OIKORA about a demo listing.</p><a class="button button-primary" href="mailto:hello@oikora.in?subject=List%20a%20business%20on%20OIKORA">List your business <span>↗</span></a></div><div class="seller-visual reveal"><div class="seller-ring seller-ring-one"></div><div class="seller-ring seller-ring-two"></div><div class="seller-ring seller-ring-three"></div><span class="seller-spark">✳</span><span class="seller-visual-copy">A GOOD BUSINESS<br><b>HAS ANOTHER CHAPTER</b></span></div></div></section>
+
+    <section class="why-section"><div class="section why-inner"><div class="why-heading reveal"><div class="eyebrow eyebrow-blue">WHY OIKORA</div><h2>Built around<br>the next move.</h2></div><div class="why-points"><article class="why-point reveal"><span>01</span><div><h3>Made for business transitions</h3><p>A focused place for buying, selling and exploring businesses.</p></div><b>↗</b></article><article class="why-point reveal"><span>02</span><div><h3>Local, with room to grow</h3><p>Beginning in Hyderabad with a vision for opportunities across India.</p></div><b>↗</b></article><article class="why-point reveal"><span>03</span><div><h3>Clear from the first look</h3><p>Listing details and demo content are presented with context.</p></div><b>↗</b></article></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-main"><div class="footer-brand-col"><a class="brand footer-brand" href="#top" aria-label="OIKORA home"><span class="brand-symbol" aria-hidden="true"><i></i><b></b></span><span>OIKORA</span></a><p>Where businesses find<br>their next chapter.</p><span class="footer-location">HYDERABAD, INDIA · STARTING HERE</span></div><div class="footer-col"><span>DISCOVER</span><a href="#opportunities">Featured opportunities</a><a href="#categories">Business categories</a><a href="#franchise">Franchises</a><a href="#corporate">Corporate marketplace</a></div><div class="footer-col"><span>FOR BUSINESS OWNERS</span><a href="#sell">List your business</a><a href="mailto:hello@oikora.in">Contact OIKORA</a><a href="#how-it-works">How it works</a></div><div class="footer-note"><span class="footer-note-mark">✳</span><p>Where businesses find<br>their next chapter.</p><a href="#top">Back to the beginning ↑</a></div></div><div class="footer-bottom"><span>© 2026 OIKORA. A marketplace in the making.</span><span>GOOD MOVES START SOMEWHERE <b>↗</b></span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
